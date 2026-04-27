@@ -1,0 +1,20 @@
+{
+  "Under Construction": [
+    "Verify RERA Registration",
+    "Check Approved Building Plan",
+    "Verify Title Deed of the Land",
+    "Check Encumbrance Certificate"
+  ],
+  "Ready to Move": [
+    "Verify Occupancy Certificate (OC)",
+    "Verify Completion Certificate (CC)",
+    "Check Title Deed",
+    "Check No Objection Certificates (NOCs) from various departments"
+  ],
+  "Plot": [
+    "Verify Title Deed",
+    "Check Encumbrance Certificate",
+    "Check Land Use Zone (NA Order)",
+    "Verify Layout Approval from local authority"
+  ]
+}
